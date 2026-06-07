@@ -1,0 +1,22 @@
+{
+  "SYSTEM_ID": "Fabric_Engine",
+  "TIER": "3",
+  "STATUS": "FINISHED",
+  "SOVEREIGN": true,
+  "CORE_FUNCTION": "Maintains the relational fabric between systems, capsules, and workflows.",
+  "CLI_HOOK": "run --fabric --sync",
+  "DEPENDENCIES": "Atlas_Mapper",
+  "INPUT_SCHEMA": "defined_per_run",
+  "OUTPUT_PATH": "./output/",
+  "OUTPUT_FORMAT": "JSONL",
+  "HARNESS": {
+    "ISOLATION": true,
+    "MERGE_ALLOWED": false,
+    "READ_OTHERS_OUTPUT": true,
+    "WRITE_OTHERS_OUTPUT": false,
+    "DRIFT_GUARD": true
+  },
+  "AUTHOR": "KillaB540703",
+  "STUDIO": "Consuming Fire Studio",
+  "GITHUB_REPO": "https://github.com/KillaB540703/Fabric_Engine"
+}
